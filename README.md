@@ -47,9 +47,7 @@ make clean    # remove all build output
 Create a fresh lab from the template:
 
 ```sh
-make template-lab1
+make template-lab0
 ```
 
-This copies `template/` to `lab1/`. The template contains the standard NES boilerplate (iNES header, reset/init sequence, vblank waits, RAM clear, vectors, blank CHR bank) with `TODO` markers where your lab code goes. The Makefile derives the ROM name from the directory name, so nothing needs editing — just write code in `src/main.s` and `make`.
-
-See [`lab0/`](lab0/) for a complete example of a finished lab — it fills in the template's `TODO`s to set the backdrop color and turn on rendering.
+This copies `template/` to `lab0/`. The template contains the standard NES boilerplate (iNES header, reset/init sequence, vblank waits, RAM clear, vectors, blank CHR bank) with `TODO` markers where your lab code goes. The Makefile derives the ROM name from the directory name, so nothing needs editing — just write code in `src/main.s` and `make`.
