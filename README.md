@@ -17,7 +17,7 @@ lab0/
 └── src/main.s    # the lab's assembly source
 ```
 
-My own solutions live in [nes-6502-course-solutions](https://github.com/bitwalk/nes-6502-course-solutions) — you'll learn far more by writing each lab yourself before comparing.
+My own labs live in [nes-6502-course-labs](https://github.com/bitwalk/nes-6502-course-labs) — you'll learn far more by writing each lab yourself before comparing.
 
 ## Prerequisites
 
