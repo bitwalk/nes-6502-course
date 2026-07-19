@@ -8,7 +8,7 @@ The full course text lives in [`book/nes-6502-assembly-complete-course.pdf`](boo
 
 ## Labs
 
-Each `labN/` directory is a self-contained cc65 project:
+You create each lab yourself from the template (see [Starting a new lab](#starting-a-new-lab)). Every lab is a self-contained cc65 project:
 
 ```
 lab0/
@@ -17,7 +17,7 @@ lab0/
 └── src/main.s    # the lab's assembly source
 ```
 
-The labs committed here are my own solutions. If you're following the course as a student, you'll learn far more by writing each lab yourself first and only comparing against mine afterwards.
+My own solutions live in [nes-6502-course-solutions](https://github.com/bitwalk/nes-6502-course-solutions) — you'll learn far more by writing each lab yourself before comparing.
 
 ## Prerequisites
 
