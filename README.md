@@ -8,7 +8,7 @@ The full course text lives in [`book/nes-6502-assembly-complete-course.pdf`](boo
 
 ## Labs
 
-You create each lab yourself from the template (see [Starting a new lab](#starting-a-new-lab)). Every lab is a self-contained cc65 project:
+You create each lab yourself from the template (see [Starting a new lab](#starting-a-new-lab)). Labs live outside the course repo, in a sibling `nes-6502-course-labs/` directory — make that your own git repo. Every lab is a self-contained cc65 project:
 
 ```
 lab0/
@@ -27,27 +27,20 @@ My own labs live in [nes-6502-course-labs](https://github.com/bitwalk/nes-6502-c
 
 ## Building
 
-Build a single lab:
+Build a lab from inside its directory:
 
 ```sh
-make -C lab0        # or: cd lab0 && make
+cd ../nes-6502-course-labs/lab0 && make
 ```
 
-The ROM lands in `lab0/build/lab0.nes` — open it in your emulator. Debug info (`.dbg`, `.map`) is generated next to it.
-
-Build or clean everything from the repo root:
-
-```sh
-make          # build all labs
-make clean    # remove all build output
-```
+The ROM lands in `build/lab0.nes` — open it in your emulator. Debug info (`.dbg`, `.map`) is generated next to it.
 
 ## Starting a new lab
 
-Create a fresh lab from the template:
+From the course repo, create a fresh lab from the template:
 
 ```sh
 make template-lab0
 ```
 
-This copies `template/` to `lab0/`. The template contains the standard NES boilerplate (iNES header, reset/init sequence, vblank waits, RAM clear, vectors, blank CHR bank) with `TODO` markers where your lab code goes. The Makefile derives the ROM name from the directory name, so nothing needs editing — just write code in `src/main.s` and `make`.
+This copies `template/` to `../nes-6502-course-labs/lab0/` (set `LABS_DIR=path` to put labs elsewhere). The template contains the standard NES boilerplate (iNES header, reset/init sequence, vblank waits, RAM clear, vectors, blank CHR bank) with `TODO` markers where your lab code goes. The Makefile derives the ROM name from the directory name, so nothing needs editing — just write code in `src/main.s` and `make`.
