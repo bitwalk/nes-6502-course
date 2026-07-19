@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# cc65 build output
+build/
+*.o
+*.nes
+*.dbg
+*.map
+*.lbl
+*.lst
+
+# Emulator state (Mesen/FCEUX save states, battery saves)
+*.sav
+*.srm
+*.mst
+*.fds.sav
